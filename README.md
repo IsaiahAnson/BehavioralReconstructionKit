@@ -66,7 +66,7 @@ Cases support **observe**, **click**, **fill**, **press**, **reload**, **navigat
 | **open** | A required claim still lacks evidence, an owner, or a passing case. |
 | **checks-passed** | The declared required claims passed this kit's checks. This is not proof of full app equivalence. |
 
-Once REA has produced Evidence for the original, save its full JSON record inside your project and add its file and Evidence ID to the matching claim in **target.json**. The [REA setup guide](REA_SETUP.md) shows the steps. The kit checks those references and an optional original artifact digest; it does not authenticate REA Evidence. For formal closure, use [REA's obligation ledger](https://github.com/morluto/rea/blob/main/docs/reconstruction-obligation-ledgers.md).
+Once REA has produced Evidence for the original, save its full JSON record inside your project and add its file and Evidence ID to the matching claim in **target.json**. The [REA setup guide](REA_SETUP.md) shows the steps. The kit checks those references and an optional original artifact digest; it does not authenticate REA Evidence. For formal closure, use [REA's obligation ledger](https://github.com/morluto/rea/blob/main/docs/reference/reconstruction-obligation-ledgers.md).
 
 ## Useful commands and limits
 
